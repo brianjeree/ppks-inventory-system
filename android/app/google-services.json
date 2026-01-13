@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "131192965136",
+    "project_id": "ppks-inventory-system",
+    "storage_bucket": "ppks-inventory-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131192965136:android:6a69d54c7bc8cddc91e295",
+        "android_client_info": {
+          "package_name": "com.example.ppks_inventory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXmMvGPzgzoYB9JTNfAHMnwtTWfUyhsZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
